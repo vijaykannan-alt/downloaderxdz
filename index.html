@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Downloader</h2>
+
+<input id="link" placeholder="Paste link">
+
+<button onclick="go()">Download</button>
+
+<script>
+function go(){
+let u=document.getElementById("link").value;
+
+if(u.includes("instagram"))
+window.open("https://snapinsta.app/?url="+u);
+
+else if(u.includes("facebook"))
+window.open("https://fdown.net/?url="+u);
+
+else if(u.includes("x.com"))
+window.open("https://ssstwitter.com/?url="+u);
+
+else alert("Link not supported");
+}
+</script>
+
+</body>
+</html>
